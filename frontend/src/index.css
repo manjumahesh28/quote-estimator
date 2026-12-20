@@ -39,8 +39,8 @@
     --muted: #a3aac4;
     --line: #2a3455;
     --line-strong: #3a4670;
-    --accent: #7d88e0;
-    --accent-hover: #9aa3ea;
+    --accent: #5f6bd1;
+    --accent-hover: #6f7bdc;
     --accent-soft: #1f2a52;
     --accent-ink: #c8ceff;
     --warn: #f7cf7a;
@@ -64,8 +64,8 @@
   --muted: #a3aac4;
   --line: #2a3455;
   --line-strong: #3a4670;
-  --accent: #7d88e0;
-  --accent-hover: #9aa3ea;
+  --accent: #5f6bd1;
+  --accent-hover: #6f7bdc;
   --accent-soft: #1f2a52;
   --accent-ink: #c8ceff;
   --warn: #f7cf7a;
@@ -121,12 +121,12 @@ h2 {
   gap: 14px;
   justify-content: space-between;
   align-items: center;
-  margin: 0 -24px 24px;
-  padding: 26px 32px;
-  background: linear-gradient(120deg, var(--room) 0%, #22305c 60%, #3a4a8a 100%);
+  margin: 0 calc(50% - 50vw) 28px;
+  padding: 28px max(24px, calc((100vw - 1200px) / 2 + 24px));
+  background: linear-gradient(90deg, #131c3b 0%, #1d2a57 100%);
   color: #fff;
-  border-radius: 0 0 22px 22px;
-  box-shadow: var(--shadow-lg);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(8, 10, 40, 0.25);
 }
 
 .muted {
@@ -139,7 +139,7 @@ h2 {
 .panel {
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: 12px;
   box-shadow: var(--shadow);
   padding: 22px;
   margin-bottom: 20px;
@@ -341,7 +341,7 @@ button.danger:hover:not(:disabled) {
 .card {
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: 12px;
   box-shadow: var(--shadow-lg);
   padding: 16px 18px;
 }
@@ -376,7 +376,7 @@ button.danger:hover:not(:disabled) {
   overflow-x: auto;
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: 12px;
   box-shadow: var(--shadow);
 }
 
@@ -447,7 +447,7 @@ td.actions { white-space: nowrap; }
 /* Small screens */
 @media (max-width: 600px) {
   .app { padding: 0 12px 32px; }
-  .top { margin: 0 -12px 18px; padding: 20px 18px; }
+  .top { margin: 0 calc(50% - 50vw) 18px; padding: 20px 16px; }
   .panel { padding: 16px; }
   .card-value { font-size: 1.1rem; }
   h1 { font-size: 1.25rem; }
