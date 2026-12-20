@@ -6,7 +6,6 @@
   },
   "routes": [
     { "handle": "filesystem" },
-    { "src": "/debug", "dest": "api/debug.py" },
-    { "src": "/(.*)", "dest": "api/index.py" }
+    { "src": "/(.*)", "dest": "api/index.py?__path=/$1" }
   ]
 }
