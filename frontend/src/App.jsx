@@ -1,5 +1,6 @@
 import { Fragment, useEffect, useState } from 'react'
 import { api } from './api.js'
+import BackgroundArt from './BackgroundArt.jsx'
 
 const TIERS = ['', 'Economy', 'Standard', 'Premium', 'Luxury']
 
