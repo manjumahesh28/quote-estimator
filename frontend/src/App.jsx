@@ -27,6 +27,7 @@ export default function App() {
   ]
   return (
     <div className="app">
+    <BackgroundArt />
       <header className="top">
         <div>
           <h1>Quote Estimator</h1>
