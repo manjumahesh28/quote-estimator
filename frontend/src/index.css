@@ -2,6 +2,13 @@
    Replaces frontend/src/index.css. Class names are unchanged, so App.jsx needs no edits.
    Add to index.html <head>:
    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"> */
+html {
+  background: var(--bg);
+}
+
+body {
+  background: transparent;
+}
 
 :root {
   --sky: #6372c8;
